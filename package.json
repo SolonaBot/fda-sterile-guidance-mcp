@@ -1,0 +1,19 @@
+{
+  "name": "fda-sterile-guidance-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for FDA sterile guidance documents",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "pdf-parse": "^1.1.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
